@@ -8,3 +8,10 @@ The raw dataset was downloaded from https://ourworldindata.org/covid-deaths.
 I used MS-SQL Server and imported the Excel files to a SQL Database in my local machine to carry forward with the analysis.
 
 I used Deaths Analysis Project on Excel Dashboard.
+
+##Project Maintainer
+
+Maintained by Arshpreet 
+
+Github:
+https://github.com/arshpreet009
